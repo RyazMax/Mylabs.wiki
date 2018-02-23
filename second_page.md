@@ -19,4 +19,4 @@ GO
 
 # 4. Можно также добавлять изображение ![МГТУ](http://sp-familyshop.ru/files/5a7/5a7bda187199bca79a1e2958cc742a07.png)
 
-[В начало](~begin)
+[go](begin)
