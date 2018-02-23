@@ -21,4 +21,4 @@ GO
 
 [go][begin]
 
-[begin]: www.vk.com
+[begin]: ~begin
